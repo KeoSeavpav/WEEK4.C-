@@ -1,0 +1,5 @@
+Bob 10
+alice 20
+sakkal 30
+theara 40
+davit 50
